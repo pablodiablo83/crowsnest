@@ -280,6 +280,20 @@ skill({ id: 'blackbox', title: 'Black box recorder', help: 'The black box record
     const d = r.data, l = d.last, when = l ? hm(l.t, c.tz) : null;
     return { ok: true, reply: d.totalRecords ? `The black box holds ${d.totalRecords} records over ${d.days.length} day${d.days.length === 1 ? '' : 's'}; the last one was at ${when} (${l.k}). Download it as JSON or CSV on the Black box page.` : 'The black box has nothing on the server yet. Phones upload automatically within a minute of the first position or event.', actions: [{ kind: 'open', label: 'Open Black box recorder', url: '/blackbox.html' }] }; } });
 
+skill({ id: 'victuals', title: 'Victuals and meal planner', help: 'What is for breakfast, lunch or dinner (the two-week plan repeats), and the shopping list progress.',
+  examples: ['what is for dinner', 'victuals shopping list'],
+  pages: ['/victuals.html'], apis: ['GET /api/victuals', 'PUT /api/victuals'],
+  match: c => (/\b(victuals?|meal plan(ner)?|what(?:'s| is) for (dinner|lunch|breakfast)|what are we eating|dinner tonight|shopping list)\b/.test(c.t) ? { meal: /\b(breakfast)\b/.test(c.t) ? 'b' : /\b(lunch)\b/.test(c.t) ? 'l' : /\b(dinner|tonight)\b/.test(c.t) ? 'd' : null, tomorrow: /\btomorrow\b/.test(c.t) } : null),
+  run: async (c, m) => { const r = await c.api('GET', '/api/victuals'); if (!r.ok) return c.fail(r);
+    const st = r.data && r.data.state; const open = [{ kind: 'open', label: 'Open Victuals', url: '/victuals.html' }];
+    if (!st) return { ok: true, reply: 'No meal plan yet. Open Victuals to set the crew and make the two-week plan.', actions: open };
+    const V = require('./public/victuals-core.js'), data = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'public', 'victuals', 'recipes.json'), 'utf8')), by = V.index(data);
+    if (!m.meal) { const list = V.shopping(st, by), ticked = list.filter(x => st.ticks && st.ticks[x.key]).length;
+      return { ok: true, reply: `Shopping list for ${st.people} people over ${V.DAYS} days: ${list.length} items, ${ticked} ticked.`, actions: open }; }
+    const idx = (V.dayIndex(st.start, c.now) + (m.tomorrow ? 1 : 0)) % V.DAYS, day = st.plan[idx] || {}, rec = by[day[m.meal]];
+    const label = { b: 'Breakfast', l: 'Lunch', d: 'Dinner' }[m.meal] + (m.tomorrow ? ' tomorrow' : ' today');
+    return { ok: true, reply: rec ? `${label} (day ${idx + 1} of ${V.DAYS}): ${rec.name}.${rec.tags && rec.tags.nuts ? ' Contains nuts.' : ''}` : `${label}: nothing planned.`, actions: open }; } });
+
 skill({ id: 'inshore', title: 'Inshore waters forecast', help: 'The Met Office inshore forecast for the nearest area.',
   examples: ['inshore forecast', 'what is the inshore waters forecast'],
   pages: ['/passage.html'], apis: ['GET /api/inshore'],
@@ -328,7 +342,7 @@ skill({ id: 'undo', title: 'Undo', help: 'Reverses the last thing I did.',
   run: async () => ({ ok: true, undo: true, reply: '' }) });   // handled by the engine (replays the last undo)
 
 // priority: exact/specific first. (Registration order above is by topic; matching order is here.)
-const ORDER = ['help', 'undo', 'blackbox', 'open', 'pattern', 'add-entry', 'edit-last', 'log', 'tap', 'rest-status', 'entries', 'who', 'voyage', 'position', 'atlantic', 'wind', 'ice', 'weather', 'tides', 'inshore', 'status'];
+const ORDER = ['help', 'undo', 'blackbox', 'victuals', 'open', 'pattern', 'add-entry', 'edit-last', 'log', 'tap', 'rest-status', 'entries', 'who', 'voyage', 'position', 'atlantic', 'wind', 'ice', 'weather', 'tides', 'inshore', 'status'];
 SKILLS.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
 // pages and routes the assistant deliberately does not cover, each with the reason (the coverage gate reads these)

@@ -23,6 +23,7 @@ run() {   # run NAME CMD...
 }
 run docker-files node tests/docker-files.js
 run map-anchors node tests/map-anchors.js
+run victuals-core node tests/victuals-core.js
 run engine node engine/hor-engine.test.js
 run tide-engine node --test engine/tide.test.js
 fresh && run api-auth node tests/api-auth.js
@@ -31,6 +32,7 @@ fresh && run api-posmove node tests/api-posmove.js
 fresh && run api-v1 node tests/api-v1.js
 fresh OPEN_METEO_BASE=http://127.0.0.1:8096 OPEN_METEO_MARINE_BASE=http://127.0.0.1:8096 && run api-atlantic node tests/api-atlantic.js
 fresh OPEN_METEO_MARINE_BASE=http://127.0.0.1:8098 NO_TIDE_WARMUP=1 && run api-tidemodel node tests/api-tidemodel.js
+fresh NO_TIDE_WARMUP=1 && run api-victuals node tests/api-victuals.js
 fresh ICE_BASE=http://127.0.0.1:8099 NO_TIDE_WARMUP=1 && run api-ice node tests/api-ice.js
 fresh OPEN_METEO_BASE=http://127.0.0.1:8097 OPEN_METEO_MARINE_BASE=http://127.0.0.1:8097 INSHORE_URL=http://127.0.0.1:8097/x IOC_BASE=http://127.0.0.1:8097 && run api-assistant node tests/api-assistant.js
 if [ "${1:-}" != "--no-browser" ]; then
@@ -44,6 +46,7 @@ if [ "${1:-}" != "--no-browser" ]; then
   fresh NO_TIDE_WARMUP=1 && run pw-trackmap node tests/pw-trackmap.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-dashboard node tests/pw-dashboard.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-assistant node tests/pw-assistant.js "$TMP"
+  fresh NO_TIDE_WARMUP=1 && run pw-victuals node tests/pw-victuals.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-blackbox node tests/pw-blackbox.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-status node tests/pw-status.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run sec-checks node tests/sec-checks.js "$TMP"

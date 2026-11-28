@@ -1368,6 +1368,9 @@ const tidesMod = require('./tides.js')(app, { db, auditRaw, getSetting, setSetti
 // ---- Black box recorder (blackbox.js): phones upload their state and errors; plain daily files to download later
 require('./blackbox.js')(app, { DATA_DIR, curDevice, BRAND, csvCell });
 
+// ---- Victuals & meal planner (victuals-api.js): the shared plan, diets and ticks
+require('./victuals-api.js')(app, { getSetting, setSetting, curDevice });
+
 // ---- Sea ice near the vessel (ice.js): concentration from NSIDC via NOAA ERDDAP; aid only
 require('./ice.js')(app, { lastPosition: tidesMod.lastPosition });
 
