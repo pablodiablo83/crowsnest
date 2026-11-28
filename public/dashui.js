@@ -13,7 +13,7 @@
     b.setAttribute('aria-pressed', night ? 'true' : 'false');
     $('themeTxt').textContent = night ? 'Day' : 'Night';
     $('themeIcon').setAttribute('href', night ? '#i-sun' : '#i-rest');
-    var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', night ? '#000000' : '#00154C');
+    var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', night ? '#000000' : '#06132E');
   }
   applyTheme(get('cn_theme') === 'night');
   $('themeBtn').addEventListener('click', function () { var n = !html.classList.contains('night'); set('cn_theme', n ? 'night' : 'day'); applyTheme(n); });

@@ -3,8 +3,8 @@
    >= 1000 px  rail left + 12-column picture grid + dock (iPad landscape, desktop)
    600-999 px  control strip on top, 2 or 3 columns of pictures (iPhone Duo upright, iPad portrait)
    < 600 px    iPhone: control strip under the header (scrolls away with the page, never fixed), 2 columns, Position full width */
-:root{--bg:#00154C;--t1:#0E2A66;--t2:#163A82;--line:rgba(255,255,255,.16);--tx:#fff;--mu:#C5D2E8;--acc:#F5B041;--rest:#38BDD9;--ok:#8FE3B0;--bad:#FF6B5B;--onacc:#00154C;
-  --sea:#0F3A7A;--land:#4C5C77;--coast:#9DB0CF;--grid:rgba(255,255,255,.14);--cl1:#EEF3FB;--cl2:#9FB3D3;--w1:#2B6CB0;--w2:#3FA36B;--w3:#E8C547;--rail:#050B22;--dockh:84px}
+:root{--bg:#06132E;--t1:#0B1D42;--t2:#10285A;--line:rgba(190,205,235,.13);--tx:#fff;--mu:#9FB0D0;--acc:#D9A35A;--rest:#5FB4CC;--ok:#7FD0A0;--bad:#F27A6B;--onacc:#06132E;
+  --sea:#0A2250;--land:#33445F;--coast:#7F93B6;--grid:rgba(190,205,235,.10);--cl1:#C9D4E8;--cl2:#6F82A6;--w1:#2A4F8A;--w2:#3E7C7A;--w3:#B58B4A;--rail:#081634;--dockh:84px}
 html.night{--bg:#000;--t1:#120303;--t2:#220606;--line:rgba(255,70,50,.3);--tx:#FF6A4D;--mu:#B8503B;--acc:#FF6A4D;--rest:#FF6A4D;--ok:#FF6A4D;--bad:#FF9C80;--onacc:#000;
   --sea:#160404;--land:#3A0E09;--coast:#FF6A4D;--grid:rgba(255,70,50,.22);--cl1:#FF6A4D;--cl2:#7E2E22;--w1:#2A0805;--w2:#7A2418;--w3:#D2492F;--rail:#0A0101}
 body.dash{margin:0;background:var(--bg);color:var(--tx);font-family:'Lato',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%}
@@ -176,3 +176,36 @@ body.dash .hb-main{font-size:18px;letter-spacing:.04em}body.dash .hb-sub{font-si
 @media (max-width:599px){body.dash .hbtn{min-height:96px;height:96px;padding:6px 4px;justify-content:center}body.dash .hb-main{font-size:15px;line-height:1.1}.hb-ic{width:22px;height:22px}body.dash .hb-sub{font-size:11px;line-height:1.15}.rglyph,.rglyph.work,.rglyph.rest{width:40px;height:40px}.rglyph svg{width:22px;height:22px}}
 @media (min-width:600px) and (max-width:999px){body.dash .hbtn{min-height:120px;height:auto}}
 @media (min-width:1000px){body.dash .hbtns{flex:none;margin:12px 0}body.dash .hbtn{flex:none;min-height:100px;height:100px}}
+
+/* ===== Refined, 25-28 Nov 2026 (Pabs: "go refined app wide"): premium marine. Flat surfaces, hairlines, small radii, small tracked labels, one muted amber, no solid slabs. ===== */
+body.dash{letter-spacing:.005em}
+body.dash .tile,body.dash .hero{border-radius:12px;box-shadow:none}
+body.dash .tile{background:var(--t1)}
+body.dash .tag,.tile .tag{color:var(--mu);font-weight:700;font-size:10.5px;letter-spacing:.16em}
+.tile .tag svg{color:#8FA2C6;stroke-width:1.4}
+.tile .cap b,.t-pos .cap b{font-weight:700}
+body.dash .hstate{font-weight:700;font-size:18px}
+body.dash .htimer{font-weight:700}
+.rglyph,.rglyph.work,.rglyph.rest{border-width:1.5px;width:34px;height:34px}
+.rglyph svg{width:19px;height:19px}
+body.dash .hbtn{border-width:1px;border-radius:10px;background:rgba(255,255,255,.025);min-height:88px;height:88px}
+body.dash .hbtn.rest{color:var(--rest);background:rgba(255,255,255,.03)}body.dash .hbtn.work{color:var(--acc);background:rgba(255,255,255,.03)}
+body.dash .hb-main{font-weight:700;letter-spacing:.1em;font-size:13px}body.dash .hb-sub{font-size:11px}
+.hb-ic{width:22px;height:22px}
+.bar{height:6px;border-radius:3px}.bar b{height:14px;top:-4px;width:2px}
+.rbtop b{font-weight:700}
+.dpill,.locset,.hdetails{font-weight:700}
+.dpill,.locset{border-radius:8px;font-size:12.5px}
+.dlogo{border-radius:8px;box-shadow:none}
+.dbrand{font-weight:700;letter-spacing:.02em}
+.ddock{border-top:1px solid var(--line)}
+.dmic{width:52px;height:52px;background:transparent;border:1.5px solid var(--acc);color:var(--acc)}
+.ditems a,.ditems button{font-weight:700;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.stalechip{font-weight:700}
+.t-wind .cap b,.t-tides .cap b,.t-sog .cap b{font-size:21px}
+.dsheet-in,.dasst{border-radius:14px 14px 0 0}
+.dsheet-h button{border-radius:8px}
+.cta,.locset{border-radius:8px}
+@media (min-width:1000px){body.dash .hbtn{min-height:88px;height:88px}.ditems a,.ditems button{font-size:11px}}
+@media (max-width:599px){body.dash .hbtn{min-height:88px;height:88px}body.dash .hb-main{font-size:12px;letter-spacing:.08em}.rglyph,.rglyph.work,.rglyph.rest{width:32px;height:32px}}
+@media (min-width:600px) and (max-width:999px){body.dash .hbtn{min-height:100px;height:auto}}

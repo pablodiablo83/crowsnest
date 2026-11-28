@@ -121,9 +121,10 @@
   // ---- Log: a notebook showing the latest line
   function logbook(text) {
     var t = String(text == null ? '' : text).slice(0, 26).replace(/[&<>"']/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]; });
-    return '<svg viewBox="0 0 220 130" role="img" aria-label="Log book" style="width:100%;height:100%"><rect x="14" y="8" width="192" height="116" rx="12" fill="var(--cl1)"/><rect x="14" y="8" width="26" height="116" rx="12" fill="var(--cl2)"/>' +
-      [0, 1, 2, 3].map(function (i) { return '<line x1="54" x2="194" y1="' + (38 + i * 24) + '" y2="' + (38 + i * 24) + '" stroke="var(--land)" stroke-width="3" stroke-linecap="round"' + (i === 3 ? ' stroke-dasharray="40 100"' : '') + '/>'; }).join('') +
-      (t ? '<text x="54" y="30" font-size="14" font-weight="900" fill="var(--land)">' + t + '</text>' : '') + [0, 1, 2].map(function (i) { return '<circle cx="27" cy="' + (30 + i * 34) + '" r="5" fill="var(--bg)"/>'; }).join('') + '</svg>';
+    // a plain line drawing of an open log: outline, a binding line, four rules
+    return '<svg viewBox="0 0 220 130" role="img" aria-label="Log book" style="width:100%;height:100%"><rect x="14" y="10" width="192" height="112" rx="6" fill="none" stroke="var(--cl2)" stroke-width="2.5"/><line x1="44" x2="44" y1="10" y2="122" stroke="var(--cl2)" stroke-width="2.5"/>' +
+      [0, 1, 2, 3].map(function (i) { return '<line x1="58" x2="' + (i === 3 ? 120 : 194) + '" y1="' + (44 + i * 20) + '" y2="' + (44 + i * 20) + '" stroke="var(--cl2)" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/>'; }).join('') +
+      (t ? '<text x="58" y="30" font-size="14" font-weight="700" fill="var(--cl1)">' + t + '</text>' : '') + [0, 1, 2].map(function (i) { return '<circle cx="29" cy="' + (36 + i * 30) + '" r="3.5" fill="var(--cl2)"/>'; }).join('') + '</svg>';
   }
 
   // ---- Atlantic: a decorative ocean chart (the real forecast is one tap away)
