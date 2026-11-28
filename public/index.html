@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/dashboard.css?v=9">
-<link rel="stylesheet" href="/dash.css?v=19">
+<link rel="stylesheet" href="/dash.css?v=21">
 <link rel="stylesheet" href="/wave.css?v=2">
 <link rel="stylesheet" href="/motion.css?v=1">
 <script src="/net.js?v=1"></script>
@@ -156,6 +156,11 @@
       <div class="pic" id="icePic"></div>
       <div class="cap"><b id="iceBig">&mdash;</b><span id="iceSub">Loading…</span></div>
     </div>
+    <a class="tile t-cel" href="/celestial.html" id="celCard" aria-label="Celestial: sun, moon and stars">
+      <div class="tag"><svg width="22" height="22" aria-hidden="true"><use href="#i-sun"/></svg>Celestial</div>
+      <div class="pic" id="celPic"></div>
+      <div class="cap"><b id="celBig">&mdash;</b><span id="celSub">Sun, moon, stars</span></div>
+    </a>
     <button type="button" class="tile t-nmea" id="nmeaBtn" aria-haspopup="dialog" aria-label="Boat data, NMEA. Not connected yet">
       <div class="tag"><svg width="22" height="22" aria-hidden="true"><use href="#i-plug"/></svg>Boat data</div>
       <div class="pic" id="nmeaPic"></div>
@@ -186,6 +191,7 @@
       <a href="/atlantic.html"><svg width="30" height="30" aria-hidden="true"><use href="#i-globe"/></svg><span>Atlantic</span></a>
       <a href="/log.html" class="d-wide"><svg width="30" height="30" aria-hidden="true"><use href="#i-log"/></svg><span>Log</span></a>
       <a href="/passage.html" class="d-wide"><svg width="30" height="30" aria-hidden="true"><use href="#i-doc"/></svg><span>Passage</span></a>
+      <a href="/celestial.html" class="d-wide"><svg width="30" height="30" aria-hidden="true"><use href="#i-sun"/></svg><span>Celestial</span></a>
       <a href="/victuals.html" class="d-wide"><svg width="30" height="30" aria-hidden="true"><use href="#i-cart"/></svg><span>Victuals</span></a>
       <a href="/status.html" class="d-wide"><svg width="30" height="30" aria-hidden="true"><use href="#i-pulse"/></svg><span>Status</span></a>
       <button type="button" class="d-narrow" id="moreBtn" aria-haspopup="dialog"><svg width="30" height="30" aria-hidden="true"><use href="#i-more"/></svg><span>More</span></button>
@@ -201,6 +207,7 @@
     <a href="/log.html"><svg width="26" height="26" aria-hidden="true"><use href="#i-log"/></svg>Log</a>
     <a href="/passage.html"><svg width="26" height="26" aria-hidden="true"><use href="#i-doc"/></svg>Passage pack</a>
     <a href="/status.html"><svg width="26" height="26" aria-hidden="true"><use href="#i-pulse"/></svg>Status</a>
+    <a href="/celestial.html"><svg width="26" height="26" aria-hidden="true"><use href="#i-sun"/></svg>Celestial</a>
     <a href="/victuals.html"><svg width="26" height="26" aria-hidden="true"><use href="#i-cart"/></svg>Victuals &amp; meal planner</a>
     <a href="/blackbox.html"><svg width="26" height="26" aria-hidden="true"><use href="#i-rec"/></svg>Black box recorder</a>
   </div>
@@ -250,6 +257,7 @@
 <div class="htoast" id="heroToast" style="display:none;" role="status"><span id="toastText"></span><button type="button" id="toastUndo">UNDO</button></div>
 <script src="/dashpics.js?v=11"></script>
 <script src="/dashboard.js?v=22"></script>
+<script src="/dashcel.js?v=2"></script>
 <script src="/outbox.js?v=1"></script>
 <script src="/hero.js?v=11"></script>
 <script src="/dashui.js?v=4"></script>

@@ -1,0 +1,4 @@
+Celestial data and code bundled for offline use in Crow's Nest:
+
+astronomy.min.js  Astronomy Engine by Don Cross, MIT License. https://github.com/cosinekitty/astronomy  (Sun, Moon and planet positions, rise and set, twilight, Moon phase.)
+stars.json, lines.json  Built from d3-celestial (Olaf Frohn, BSD-3-Clause), which derives from the Hipparcos catalogue (ESA, 1997) and the constellation line data of Stellarium/IAU. Magnitude 5.0 and brighter, epoch J2000.

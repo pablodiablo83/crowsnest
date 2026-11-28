@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06132E">
+<title>Celestial - Crow's Nest</title>
+<link rel="icon" type="image/png" href="/assets/icon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/hor.css?v=4">
+<link rel="stylesheet" href="/ui.css?v=4">
+<link rel="stylesheet" href="/celestial.css?v=1">
+<link rel="stylesheet" href="/motion.css?v=1">
+<script src="/net.js?v=1"></script>
+<script src="/motion.js?v=3"></script>
+<script src="/blackbox.js?v=3"></script>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/manifest.json?v=3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Crow's Nest">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+<body>
+<div class="c-wrap">
+  <header class="h-top">
+    <a class="h-back" href="/" aria-label="Back to dashboard"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Dashboard</a>
+    <div class="h-title"><h1>Celestial</h1><p class="c-sub" id="cSub">Loading&hellip;</p></div>
+  </header>
+  <div class="c-seg" role="tablist" aria-label="Celestial views">
+    <button type="button" role="tab" data-tab="sky" aria-pressed="true">Sky</button>
+    <button type="button" role="tab" data-tab="times" aria-pressed="false">Times</button>
+    <button type="button" role="tab" data-tab="stars" aria-pressed="false">Stars</button>
+  </div>
+  <div id="cPos" class="c-card c-pos" hidden>
+    <div class="c-lab">Where are you?</div>
+    <p class="c-note">No position yet. Enter one (decimal degrees, north and east positive) or allow location on the dashboard.</p>
+    <div class="c-form"><label>Latitude<input id="cLat" inputmode="decimal" autocomplete="off" placeholder="25.69"></label><label>Longitude<input id="cLon" inputmode="decimal" autocomplete="off" placeholder="-22.52"></label><button type="button" class="c-btn" id="cSet">Use this position</button></div>
+  </div>
+  <div class="c-card c-timebar" id="cTime" hidden><div class="c-time"><button type="button" id="cNow">Now</button><input type="range" id="cOff" min="-720" max="720" step="15" value="0" aria-label="Time offset from now, hours"></div><div class="c-when" id="cWhen"></div></div>
+  <main id="cMain" aria-live="polite"></main>
+  <p class="c-foot">An aid, not an almanac: positions are computed here with the Astronomy Engine and the Hipparcos star catalogue. For a sight, use the Nautical Almanac.</p>
+</div>
+<script src="/celestial/astronomy.min.js?v=1"></script>
+<script src="/celestial-core.js?v=1"></script>
+<script src="/celestial.js?v=1"></script>
+</body>
+</html>

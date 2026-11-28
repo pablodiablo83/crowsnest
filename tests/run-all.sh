@@ -24,6 +24,7 @@ run() {   # run NAME CMD...
 run docker-files node tests/docker-files.js
 run map-anchors node tests/map-anchors.js
 run victuals-core node tests/victuals-core.js
+run celestial-core node tests/celestial-core.js
 run engine node engine/hor-engine.test.js
 run tide-engine node --test engine/tide.test.js
 fresh && run api-auth node tests/api-auth.js
@@ -47,6 +48,7 @@ if [ "${1:-}" != "--no-browser" ]; then
   fresh NO_TIDE_WARMUP=1 && run pw-trackmap node tests/pw-trackmap.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-dashboard node tests/pw-dashboard.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-assistant node tests/pw-assistant.js "$TMP"
+  fresh NO_TIDE_WARMUP=1 && run pw-celestial node tests/pw-celestial.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-victuals node tests/pw-victuals.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-blackbox node tests/pw-blackbox.js "$TMP"
   fresh NO_TIDE_WARMUP=1 && run pw-status node tests/pw-status.js "$TMP"

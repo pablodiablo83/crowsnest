@@ -31,7 +31,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); 
       const bl = document.getElementById('dBuild'), mic = document.getElementById('micBtn'); const bld = { txt: bl.textContent, ...r(bl), micTop: mic.getBoundingClientRect().top + scrollY, micL: mic.getBoundingClientRect().left };
       return { bld, tiles, overlap, hero, dock, btn, small, sw: document.documentElement.scrollWidth, iw: innerWidth, rail: getComputedStyle(document.getElementById('dmain')).display };
     });
-    ok(m.tiles.length === 11 && m.tiles.every(t => t.vis), name + ': 11 tiles shown (' + m.tiles.length + ')');
+    ok(m.tiles.length === 12 && m.tiles.every(t => t.vis), name + ': 12 tiles shown (' + m.tiles.length + ')');
     ok(/^build ([0-9a-f]{7,}|\?)$/.test(m.bld.txt) && m.bld.r <= m.iw && m.bld.l > m.iw / 2 - 40, name + ': build label bottom right (' + m.bld.txt + ')');
     ok(m.sw <= m.iw + 1, name + ': no sideways scroll (' + m.sw + ' ≤ ' + m.iw + ')');
     ok(m.overlap === 0, name + ': tiles do not overlap');

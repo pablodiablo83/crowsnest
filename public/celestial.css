@@ -1,0 +1,36 @@
+/* Celestial (28 Nov 2026): same tokens as the other pages; Night follows html.night. SVG uses classes so colours come from the tokens. */
+.c-wrap{max-width:760px;margin:0 auto;padding:14px 16px calc(40px + env(safe-area-inset-bottom))}
+.c-sub{color:var(--muted);font-size:13px;margin-top:2px}
+.c-seg{display:flex;border:1px solid var(--line-2);border-radius:8px;overflow:hidden;margin:0 0 12px}
+.c-seg button{flex:1;min-height:44px;background:none;border:0;border-right:1px solid var(--line);color:var(--muted);font:700 11.5px Lato,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.c-seg button:last-child{border-right:0}
+.c-seg button[aria-pressed=true]{background:rgba(217,163,90,.14);color:var(--amber-l)}
+html.night .c-seg button[aria-pressed=true]{background:rgba(255,106,77,.14);color:var(--amber)}
+.c-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 12px}
+.c-lab{font-size:10.5px;font-weight:700;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-bottom:10px}
+.c-note{color:var(--muted);font-size:13px;margin:0 0 10px}
+.c-foot{color:var(--muted);font-size:11.5px;margin:6px 2px 0}
+.c-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}.c-form label{display:block;font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.c-form input{display:block;width:100%;min-height:44px;margin-top:4px;background:transparent;border:1px solid var(--line-2);border-radius:8px;color:var(--text);padding:0 10px;font:16px Lato,system-ui,sans-serif}
+.c-btn{grid-column:1/3;min-height:48px;border-radius:10px;border:1px solid var(--amber);background:var(--amber);color:#06132E;font:700 12px Lato,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+html.night .c-btn{color:#000}
+.c-chart{display:block;width:100%;max-width:560px;margin:0 auto;height:auto;aspect-ratio:1}
+.cs-bg{fill:var(--bg);stroke:var(--line-2)}.cs-ring{fill:none;stroke:var(--line);stroke-width:1}.cs-card{fill:var(--muted);font:700 11px Lato,system-ui,sans-serif;text-anchor:middle}
+.cs-star{fill:var(--text)}.cs-ln{stroke:var(--cyan);stroke-opacity:.38;stroke-width:1;fill:none}
+.cs-nm{fill:var(--muted);font:10.5px Lato,system-ui,sans-serif}.cs-pl{fill:var(--cyan-l);font:700 11px Lato,system-ui,sans-serif}
+.cs-sun{fill:var(--amber)}.cs-sunr{fill:none;stroke:var(--amber);stroke-opacity:.45}.cs-moon{fill:var(--text)}.cs-moond{fill:var(--bg)}.cs-moono{fill:none;stroke:var(--text);stroke-opacity:.6}
+.cs-planet{fill:var(--cyan-l)}.cs-nav{fill:none;stroke:var(--amber);stroke-width:1.2}.cs-num{fill:var(--amber);font:700 10px Lato,system-ui,sans-serif;text-anchor:middle}
+.c-chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.c-chip{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line-2);background:transparent;color:var(--muted);font:700 11.5px Lato,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.c-chip[aria-pressed=true]{border-color:var(--amber);color:var(--amber-l)}
+.c-time{display:flex;align-items:center;gap:10px;margin:8px 0 2px}.c-time input[type=range]{flex:1;min-height:44px}
+.c-time button{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line-2);background:transparent;color:var(--text);font:700 11.5px Lato,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.c-when{font-variant-numeric:tabular-nums;font-weight:700;text-align:center;margin:2px 0 4px}
+.c-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:420px){.c-cols{grid-template-columns:1fr}}
+.c-big{font-size:22px;font-weight:900;line-height:1.1}.c-small{color:var(--muted);font-size:12.5px;margin-top:3px}
+.c-row{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);min-height:44px}.c-row:last-child{border-bottom:0}
+.c-row b{flex:1;font-weight:700}.c-row span{font-variant-numeric:tabular-nums;text-align:right}.c-row small{display:block;color:var(--muted);font-size:11.5px}
+.c-tl{width:100%;height:auto;display:block}
+.tl-night{fill:var(--panel-2)}.tl-astro{fill:rgba(95,180,204,.12)}.tl-naut{fill:rgba(95,180,204,.24)}.tl-civ{fill:rgba(217,163,90,.28)}.tl-day{fill:rgba(217,163,90,.55)}.tl-moon{fill:var(--text);fill-opacity:.55}.tl-now{stroke:var(--text);stroke-width:2}.tl-tx{fill:var(--muted);font:10px Lato,system-ui,sans-serif;text-anchor:middle}
+.c-num{display:inline-grid;place-items:center;width:22px;height:22px;border:1.2px solid var(--amber);border-radius:50%;color:var(--amber);font:700 11px Lato,system-ui,sans-serif;margin-right:10px;flex:none}
+.c-timebar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 16px 6px}

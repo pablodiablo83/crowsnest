@@ -280,6 +280,21 @@ skill({ id: 'blackbox', title: 'Black box recorder', help: 'The black box record
     const d = r.data, l = d.last, when = l ? hm(l.t, c.tz) : null;
     return { ok: true, reply: d.totalRecords ? `The black box holds ${d.totalRecords} records over ${d.days.length} day${d.days.length === 1 ? '' : 's'}; the last one was at ${when} (${l.k}). Download it as JSON or CSV on the Black box page.` : 'The black box has nothing on the server yet. Phones upload automatically within a minute of the first position or event.', actions: [{ kind: 'open', label: 'Open Black box recorder', url: '/blackbox.html' }] }; } });
 
+skill({ id: 'celestial', title: 'Sun, moon and stars', help: 'Sunrise, sunset, twilight, moonrise, moonset and moon phase where you are, and what is above you tonight (Celestial page).',
+  examples: ['when is sunset', 'what time is moonrise', 'when does nautical twilight start', 'what phase is the moon'],
+  pages: ['/celestial.html'], apis: [],
+  match: c => { const m = c.t.match(/\b(sun ?rise|sun ?set|dawn|dusk|twilight|moon ?rise|moon ?set|moon phase|phase of the moon|what phase|full moon|new moon|solar noon|day ?length|celestial|star chart|stars? (?:tonight|above|up))\b/); return m ? { what: m[1].replace(/\s/g, '') } : null; },
+  run: async (c, m) => { const p = await c.where(true); if (p.lat == null) return { ok: false, reply: 'I do not know where you are yet: allow location on this phone, or log a position first.' };
+    const A = require('astronomy-engine'), K = require('./public/celestial-core.js')(A), now = new Date(c.now), d = K.day(now, p.lat, p.lon, c.tz), nm = K.nextMoons(now), bo = K.bodies(now, p.lat, p.lon), mo = bo.Moon;
+    const t = x => x ? hm(x.getTime(), c.tz) + ' (' + hm(x.getTime(), 0) + ' UTC)' : 'none today', open = [{ kind: 'open', label: 'Open Celestial', url: '/celestial.html' }], w = m.what;
+    const where = `${p.label.toLowerCase()} (${p.lat.toFixed(1)}, ${p.lon.toFixed(1)})`;
+    if (/rise|set|dawn|dusk|noon|daylength/.test(w) && /sun|dawn|dusk|noon|daylength/.test(w)) { if (d.polar) return { ok: true, reply: d.polar === 'day' ? 'Midnight sun: the Sun does not set today ' + where + '.' : 'Polar night: the Sun does not rise today ' + where + '.', actions: open };
+      const dl = d.dayLengthMin; return { ok: true, reply: `Today ${where}: sunrise ${t(d.sunrise)}, solar noon ${t(d.transit)}, sunset ${t(d.sunset)}. Day length ${Math.floor(dl / 60)} h ${dl % 60} m.`, actions: open }; }
+    if (/twilight/.test(w)) return { ok: true, reply: `Twilight today ${where}: civil ${t(d.civil.begin)} to ${t(d.civil.end)}; nautical ${t(d.nautical.begin)} to ${t(d.nautical.end)}; astronomical ${t(d.astro.begin)} to ${t(d.astro.end)}. Star sights are best in nautical twilight.`, actions: open };
+    if (/moon(rise|set)/.test(w)) return { ok: true, reply: `Moon today ${where}: moonrise ${t(d.moonrise)}, moonset ${t(d.moonset)}. ${mo.name}, ${Math.round(mo.frac * 100)}% lit.`, actions: open };
+    if (/moon|phase/.test(w)) return { ok: true, reply: `${mo.name}, ${Math.round(mo.frac * 100)}% lit. Next full moon ${dayLabel(nm.full.getTime(), c.tz)}, next new moon ${dayLabel(nm.newMoon.getTime(), c.tz)}.`, actions: open };
+    const up = K.PLANETS.filter(n => bo[n].alt > 5).map(n => `${n} ${Math.round(bo[n].alt)}°`);
+    return { ok: true, reply: `The Celestial page shows the sky above you. Now: Sun ${bo.Sun.alt >= 0 ? 'up' : 'below the horizon'}, Moon ${mo.alt >= 0 ? 'up' : 'below the horizon'} (${Math.round(mo.frac * 100)}% lit)` + (up.length ? '; planets up: ' + up.join(', ') : '') + '.', actions: open }; } });
 skill({ id: 'victuals', title: 'Victuals and meal planner', help: 'What is for breakfast, lunch or dinner (the two-week plan repeats), and the shopping list progress.',
   examples: ['what is for dinner', 'victuals shopping list'],
   pages: ['/victuals.html'], apis: ['GET /api/victuals', 'PUT /api/victuals'],
@@ -342,7 +357,7 @@ skill({ id: 'undo', title: 'Undo', help: 'Reverses the last thing I did.',
   run: async () => ({ ok: true, undo: true, reply: '' }) });   // handled by the engine (replays the last undo)
 
 // priority: exact/specific first. (Registration order above is by topic; matching order is here.)
-const ORDER = ['help', 'undo', 'blackbox', 'victuals', 'open', 'pattern', 'add-entry', 'edit-last', 'log', 'tap', 'rest-status', 'entries', 'who', 'voyage', 'position', 'atlantic', 'wind', 'ice', 'weather', 'tides', 'inshore', 'status'];
+const ORDER = ['help', 'undo', 'blackbox', 'celestial', 'victuals', 'open', 'pattern', 'add-entry', 'edit-last', 'log', 'tap', 'rest-status', 'entries', 'who', 'voyage', 'position', 'atlantic', 'wind', 'ice', 'weather', 'tides', 'inshore', 'status'];
 SKILLS.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
 // pages and routes the assistant deliberately does not cover, each with the reason (the coverage gate reads these)
