@@ -319,11 +319,11 @@ skill({ id: 'inshore', title: 'Inshore waters forecast', help: 'The Met Office i
     const b = (a.blocks || [])[0], txt = b ? (b.items.length ? b.items.map(i => i[0] + ': ' + i[1]).join('; ') : b.text) : '';
     return { ok: true, reply: `${a.name} (${d.nearest.distanceNm} nm): ${b ? b.title + ' – ' : ''}${txt}${d.stale ? ' (Met Office unreachable: showing the last copy)' : ''} © Crown copyright, Met Office.` }; } });
 
-skill({ id: 'atlantic', title: 'Atlantic weather', help: 'Opens the Atlantic chart: conditions where you are and where you will be.',
-  examples: ['atlantic weather', 'what will it be like along my route'],
+skill({ id: 'atlantic', title: 'Atlantic weather', help: 'Opens the Atlantic chart: conditions where you are and where you will be, plus the ARC forecast zones (Zones tab).',
+  examples: ['atlantic weather', 'what will it be like along my route', 'atlantic forecast zones'],
   pages: ['/atlantic.html'], apis: ['GET /api/atlantic/wx', 'GET /api/atlantic/status', 'POST /api/atlantic/refresh'],
-  match: c => (/\b(atlantic|arc|crossing|along my route|my route|ahead on)\b/.test(c.t) ? {} : null),
-  run: async () => ({ ok: true, reply: 'The Atlantic page shows the weather where you are now and where you will be every 12 hours.', actions: [{ kind: 'open', label: 'Open Atlantic weather', url: '/atlantic.html' }] }) });
+  match: c => (/\b(atlantic|arc|crossing|along my route|my route|ahead on|forecast zones?)\b/.test(c.t) ? {} : null),
+  run: async () => ({ ok: true, reply: 'The Atlantic page shows the weather where you are now and where you will be every 12 hours. The Zones tab colours each ARC forecast zone by wind.', actions: [{ kind: 'open', label: 'Open Atlantic weather', url: '/atlantic.html' }] }) });
 
 skill({ id: 'log', title: 'Ship’s log', help: 'Adds a line to the ship’s log, or shows the latest lines.',
   examples: ['log: engine checks done', 'show the log'],

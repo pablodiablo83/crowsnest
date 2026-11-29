@@ -55,6 +55,17 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); 
   await pg.click('#layers button[data-l=sea]'); await pg.waitForTimeout(300); ok(await lit() > 100, 'sea layer draws');
   await pg.screenshot({ path: OUT + '/atlantic.png' });
   await pg.click('#bAhead'); ok(await pg.locator('#ahead').isVisible(), 'chart button returns to the list');
+  // ---- Zones tab (29 Nov 2026): the ARC zone GPX as a view ----
+  await pg.click('#ahZones'); ok(await pg.locator('#zones').isVisible() && !(await pg.locator('#ahead').isVisible()), 'Zones opens from the list');
+  await pg.waitForSelector('.zn-ln', { state: 'attached' });
+  ok(await pg.locator('.zn-z').count() === 23 && await pg.locator('.zn-ln').count() === 19, 'Zones draws 23 zones and the 19 grid lines from the GPX');
+  ok(await pg.locator('.zn-w').first().textContent().then(t => +t > 0), 'each zone shows its mean wind');
+  await pg.click('.zn-z[data-z="GG"]'); ok(/zone gg/i.test(await pg.locator('.zn-card').first().innerText()), 'tapping a zone shows its bulletin');
+  const w0 = await pg.locator('#znWhen').innerText(); await pg.click('#znNext'); ok(await pg.locator('#znWhen').innerText() !== w0, 'the time stepper moves the forecast');
+  await pg.click('#znNow'); await pg.click('#znAhead'); ok(await pg.locator('#ahead').isVisible() && !(await pg.locator('#zones').isVisible()), 'Zones returns to Now and ahead');
+  await pg.click('#ahChart'); await pg.click('#bZones'); ok(await pg.locator('#zones').isVisible(), 'the chart header has a Zones button');
+  await pg.click('#znChart'); ok(!(await pg.locator('#zones').isVisible()) && !(await pg.locator('#ahead').isVisible()), 'Zones to Chart');
+  await pg.click('#bAhead');
   ok(errs.length === 0, 'no page errors at end ' + errs.join('|'));
   await br.close(); process.exit(fails ? 1 : 0);
 })();

@@ -1,0 +1,656 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:opencpn="http://www.opencpn.org" version="1.1" creator="OpenCPN" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <wpt lat="26.25" lon="-14.5">
+    <time>2011-11-20T16:47:24Z</time>
+    <name>AA</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>0c3a3d22-6fbc-4b0a-8c46-0dee63ae4963</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="26.25" lon="-21.0">
+    <time>2011-11-20T16:48:42Z</time>
+    <name>BB</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>1fd87730-ed74-4490-bc5c-42f24e4881f3</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="26.25" lon="-29.0">
+    <time>2011-11-20T16:49:44Z</time>
+    <name>CC</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>0a1d6461-3310-4733-a6af-7d7c4829b5f5</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="26.25" lon="-36.5">
+    <time>2011-11-20T16:50:45Z</time>
+    <name>DD</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>6e467958-f240-428f-aa60-641d0f0eacec</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <!--***********************************************************************-->
+  <wpt lat="25.0" lon="-43.5">
+    <time>2011-11-20T16:51:20Z</time>
+    <name>EE</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>7c69520e-9a2b-4a8f-a2f9-a71e581db54d</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="25.0" lon="-51.0">
+    <time>2011-11-20T16:51:55Z</time>
+    <name>FF</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>0c428548-e350-4e14-853f-b38c300b0b13</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <!--**********************************************************************-->
+  <wpt lat="20.0" lon="-20.5">
+    <time>2011-11-20T16:52:37Z</time>
+    <name>GG</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>6967f0b4-f4db-4a83-8535-e91c4d3a3d64</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="20.0" lon="-29.0">
+    <time>2011-11-20T16:53:15Z</time>
+    <name>HH</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>5d6a2139-943f-4ca7-93fc-0fc62f8df4e7</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="20.0" lon="-36.5">
+    <time>2011-11-20T16:53:46Z</time>
+    <name>II</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>0c196c35-cd1a-497e-8380-1fb409277bbc</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="20.0" lon="-43.5">
+    <time>2011-11-20T16:54:22Z</time>
+    <name>JJ</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>203b1dc6-ab35-40e8-ad34-55d06a96bf01</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="20.0" lon="-51.0">
+    <time>2011-11-20T16:54:48Z</time>
+    <name>KK</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>7e019dba-ea3b-4389-b75e-74817b0fe7b3</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="20.0" lon="-58.75">
+    <time>2011-11-20T16:55:23Z</time>
+    <name>LL</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>24515362-6f1a-46e3-8c03-fc0a4d8bf0ab</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <!--**********************************************************************-->
+  <wpt lat="15.0" lon="-20.5">
+    <time>2011-11-20T16:55:55Z</time>
+    <name>MM</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>417e9ef1-b887-478d-a269-92fb057f87d5</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="15.0" lon="-29.0">
+    <time>2011-11-20T16:56:28Z</time>
+    <name>NN</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>132d986f-1760-4466-b17c-d5be3a89861e</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="15.0" lon="-36.5">
+    <time>2011-11-20T16:56:57Z</time>
+    <name>OO</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>45e587bc-248e-4751-b685-d4063e44a4e3</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="15.0" lon="-43.5">
+    <time>2011-11-20T16:57:37Z</time>
+    <name>PP</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>7875be6a-5b61-4e94-9f2a-8a146e8bd036</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="15.0" lon="-51.0">
+    <time>2011-11-20T16:58:23Z</time>
+    <name>QQ</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>48b279c2-fb28-45bc-b4c8-363824f1fcba</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="15.0" lon="-58.75">
+    <time>2011-11-20T16:59:58Z</time>
+    <name>RR</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>73d370f9-6f6e-429d-852a-118f74943a56</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <!--**********************************************************************-->
+  <wpt lat="9.75" lon="-36.5">
+    <time>2011-11-20T17:00:35Z</time>
+    <name>TT</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>2674d8a9-057c-4d61-9227-4c684f4115c5</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="9.75" lon="-43.5">
+    <time>2011-11-20T17:01:15Z</time>
+    <name>UU</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>3bc61468-32b4-4784-95b0-380a7cda22b0</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="9.75" lon="-51.0">
+    <time>2011-11-20T17:01:29Z</time>
+    <name>VV</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>7f49d89f-0f5e-45c6-a3a8-7d522ae461d4</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <!--**********************************************************************-->
+  <wpt lat="9.75" lon="-29.0">
+    <name>SS</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>8ae5ac01-fc68-4834-91e6-6b1769ec3e26</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <wpt lat="11.25" lon="-58.75">
+    <name>WW</name>
+    <sym>empty</sym>
+    <type>WPT</type>
+    <extensions>
+      <opencpn:guid>37a07af9-c8fb-4400-b4e8-c46592457023</opencpn:guid>
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:viz_name>1</opencpn:viz_name>
+    </extensions>
+  </wpt>
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>2e0e8ce0-428c-4382-90a2-bd173873b298</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="30" lon="-40">
+        <time>2011-11-20T15:45:26Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="30" lon="-12">
+        <time>2011-11-20T15:45:30Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>0960e630-f939-424f-8105-56c36526621e</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="30" lon="-40">
+        <time>2011-11-20T15:49:10Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="12.5" lon="-40">
+        <time>2011-11-20T15:49:20Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--***********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>2d0dfe61-8947-4d14-a54c-5f3831ee5b9c</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="12.5" lon="-62.5">
+        <time>2011-11-20T15:50:23Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="12.5" lon="-16">
+        <time>2011-11-20T15:50:59Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--**********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>1f99d01b-2508-4862-bf3f-ab02457a24e3</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="30" lon="-33">
+        <time>2011-11-20T15:51:48Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="12.5" lon="-33">
+        <time>2011-11-20T15:51:51Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--**********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>01836800-fbc7-4d0a-8955-fb5f02289f3e</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="30" lon="-25">
+        <time>2011-11-20T15:52:52Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="7" lon="-25">
+        <time>2011-11-20T15:52:56Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--***********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>11976bbb-dfea-4e85-8276-cf9c564888fd</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="30" lon="-17">
+        <time>2011-11-20T15:55:30Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="22.5" lon="-17">
+        <time>2011-11-20T15:55:33Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--***********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>44f0aa70-b196-493a-95f3-50f00147858f</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="27.5" lon="-55">
+        <time>2011-11-20T15:56:40Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="27.5" lon="-40">
+        <time>2011-11-20T15:56:43Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--**********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>7ee0b395-afff-40c8-981d-933f03989a09</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="27.5" lon="-55">
+        <time>2011-11-20T15:58:26Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="12.5" lon="-55">
+        <time>2011-11-20T15:58:29Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--**********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>2143bb55-d349-4d7d-8ff8-de1559e9ea10</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="27.5" lon="-47">
+        <time>2011-11-20T16:00:34Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="7" lon="-47">
+        <time>2011-11-20T16:00:37Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--**********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>0ec10f50-2e12-4e14-91f5-19f0377d65f3</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="22.5" lon="-62.5">
+        <time>2011-11-20T16:02:31Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="22.5" lon="-12">
+        <time>2011-11-20T16:02:33Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--**********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>674c2274-b8b7-4ffe-aaad-b3db6873e299</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="22.5" lon="-62.5">
+        <time>2011-11-20T16:06:02Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="10" lon="-62.5">
+        <time>2011-11-20T16:06:05Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--*********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>19304ee9-d356-4c53-9641-dd0174d6ae34</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="17.5" lon="-62.5">
+        <time>2011-11-20T16:09:08Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="17.5" lon="-16">
+        <time>2011-11-20T16:09:09Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--*********************************************************************
+*********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>0f15075d-0824-4388-9efc-3a92079a7cf3</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="12.5" lon="-33">
+        <time>2011-11-20T16:11:23Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="7" lon="-33">
+        <time>2011-11-20T16:11:26Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>61e371a2-1268-4939-b61c-0ae52e9f80bb</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="7" lon="-25">
+        <time>2011-11-20T16:14:25Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="7" lon="-55">
+        <time>2011-11-20T16:14:27Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--*********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>0670e4cb-3c40-4d98-b3c3-295c5e542732</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="12.5" lon="-40">
+        <time>2011-11-20T16:16:49Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="7" lon="-40">
+        <time>2011-11-20T16:16:51Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>41f80d28-115e-4e33-a422-78c70a0a76d6</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="30" lon="-12">
+        <time>2011-11-20T16:18:13Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="22.5" lon="-12">
+        <time>2011-11-20T16:18:16Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>28e37396-7f3e-4583-a499-cf826e2d8c86</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="22.5" lon="-16">
+        <time>2011-11-20T16:20:06Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="12.5" lon="-16">
+        <time>2011-11-20T16:20:08Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>4e4f9baa-404b-4c3d-bfea-a6cc396a73b4</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="10" lon="-55">
+        <time>2011-11-20T16:22:20Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="10" lon="-62.5">
+        <time>2011-11-20T16:22:22Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--*********************************************************************-->
+  <trk>
+    <extensions>
+      <opencpn:start />
+      <opencpn:end />
+      <opencpn:viz>1</opencpn:viz>
+      <opencpn:guid>73a91d09-bd52-4bd6-b5b6-e881705e822f</opencpn:guid>
+    </extensions>
+    <trkseg>
+      <trkpt lat="12.5" lon="-55">
+        <time>2011-11-20T16:24:50Z</time>
+        <name>001</name>
+        <sym>empty</sym>
+      </trkpt>
+      <trkpt lat="7" lon="-55">
+        <time>2011-11-20T16:24:53Z</time>
+        <name>002</name>
+        <sym>empty</sym>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <!--**********************************************************************-->
+</gpx>
